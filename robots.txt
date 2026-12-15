@@ -1,0 +1,3 @@
+# DeskDiary is not launched. Remove this disallow before go-live.
+User-agent: *
+Disallow: /
